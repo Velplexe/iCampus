@@ -1,4 +1,4 @@
-# plasma_arduino
+# miniature
 
 <div align="center">
 

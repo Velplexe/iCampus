@@ -1,4 +1,4 @@
-# miniature
+# graphical
 
 <div align="center">
 
